@@ -158,7 +158,7 @@ def test_topic(base_wait_for, base_sleep):
 def test_payload_format_indicator():
   # [MQTT-3.3.2-4]
   publish_properties = MQTTV5.Properties(MQTTV5.PacketTypes.PUBLISH)
-  publish_properties.PayloadFormatIndicator = 56
+  publish_properties.PayloadFormatIndicator = 1
   aclient.connect(host=host, port=port, cleanstart=True)
   aclient.subscribe([topics[0]], [MQTTV5.SubscribeOptions(2)])
   time.sleep(0.1)
